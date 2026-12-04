@@ -1,0 +1,53 @@
+<?php
+?>
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Conversion de Medidas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        fieldset {
+            background-color: antiquewhite;
+            margin: 40px;
+            padding: 10px;
+            width: 80%;
+        }
+
+        .btn {
+            margin-top: .25rem;
+            padding: .3rem;
+        }
+
+        label {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<fieldset>
+    <legend>Conversion de medidas</legend>
+    <form action="datos.php" method="post">
+        <label for="medida">Medida en metros </label>
+        <input type="text" name="medida" id="medida">
+        <br>
+        <label for="unidad">Unidad de destino</label>
+        <select name="unidad" id="unidad">
+            <option value="km">Kilómetros</option>
+            <option value="cm">Centímetros</option>
+            <option value="mm">Milímetros</option>
+        </select>
+        <br>
+        <input type="submit" value="Enviar" class="btn">
+        <input type="reset" value="Limpiar" class="btn">
+    </form>
+</fieldset>
+
+</body>
+</html>

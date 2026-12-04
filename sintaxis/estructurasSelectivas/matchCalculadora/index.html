@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        fieldset {
+            background-color: antiquewhite;
+            margin: 40px;
+            padding: 10px;
+            width: 80%;
+        }
+
+        .btn {
+            margin-top: .25rem;
+            padding: .3rem;
+        }
+
+        label {
+            font-weight: bold;
+        }
+        .num{
+            width: 2rem;
+        }
+    </style>
+</head>
+<body>
+<fieldset>
+    <legend>Conversion de medidas</legend>
+    <form action="datos.php" method="post">
+        <label for="num1"></label>
+        <input type="text" name="num1" id="num1" class="num" >
+        <label for="operador"></label>
+        <select name="operador" id="operador">
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="*">*</option>
+            <option value="/">/</option>
+        </select>
+
+        <label for="num2"></label>
+        <input type="text" name="num2" id="num2" class="num">
+        <br>
+        <input type="submit" value="Calcular" class="btn">
+        <input type="reset" value="Limpiar" class="btn">
+    </form>
+</fieldset>
+
+</body>
+</html>

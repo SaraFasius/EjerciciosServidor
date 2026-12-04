@@ -1,0 +1,40 @@
+<?php
+?>
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Clasificación de edades</title>
+    <style>
+        fieldset {
+            background-color: antiquewhite;
+            margin: 40px;
+            padding: 10px;
+            width: 80%;
+        }
+        .btn{
+            margin-top: .25rem;
+            padding: .3rem;
+        }
+    </style>
+</head>
+<body>
+<fieldset>
+    <legend>Inserta la edad</legend>
+    <form action="datos.php" method="post">
+        <label>Nombre</label>
+        <input type="text" name="name" id="" >
+
+        <label>Edad</label>
+        <input type="text" name="age" id="" >
+
+        <input type="submit" value="Enviar" class="btn">
+        <input type="reset" value="Limpiar" class="btn">
+    </form>
+</fieldset>
+
+</body>
+</html>

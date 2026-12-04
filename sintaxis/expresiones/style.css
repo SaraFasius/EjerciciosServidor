@@ -1,0 +1,98 @@
+.box{
+    border: 2px solid #007BFF;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 10px 0;
+    background-color: #ffffff;
+}
+.resultado{
+    border: 2px solid #007BFF;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 10px 0;
+    background-color: #ffffff;
+}
+.box h2{
+    margin-top: 0;
+    color: #007BFF;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    background-color: #f5f5f5;
+    width: 80%;
+    max-width: 90%;
+    margin: auto;
+}
+hr{
+    height: 5px;
+    background:green
+}
+/* Estilos especÃ­ficos del ejercicio de expresiones */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th {
+    background-color: #007BFF;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #f1f5f9;
+}
+
+tr:hover {
+    background-color: #e0edff;
+}
+
+/* Valores de los operandos */
+.operando {
+    color: #007BFF;
+    font-weight: bold;
+}
+
+/* ExpresiÃ³n escrita en PHP */
+.expresion {
+    font-family: monospace;
+    font-size: 1.1em;
+}
+
+/* ExpresiÃ³n con los valores de los operandos */
+.evaluacion {
+    font-family: monospace;
+    color: #9333ea;
+}
+
+/* Resultado de evaluar la expresiÃ³n */
+td.resultado {
+    color: #15803d;
+    font-weight: bold;
+    font-size: 1.2em;
+    border: 1px solid #ddd;
+    padding: 12px;
+    background-color: transparent;
+}
+
+/* Tipo de dato del resultado */
+.tipo {
+    color: #64748b;
+    font-style: italic;
+}
+
+/* Permite visualizar tablas anchas */
+.tabla {
+    overflow-x: auto;
+
+}

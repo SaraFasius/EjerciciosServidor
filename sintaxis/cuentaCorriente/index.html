@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio PHP</title>
+    <link rel="stylesheet" href="/servidor/css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <form action="cuentas.php" method="post">
+        Importe cuenta corriente <input type="text" name="cuenta_corriente" id=""><br />
+        Importe cuenta ahorro <input type="text" name="cuenta_ahorro" id=""><br />
+        Saldo a ingresar o descontar <input type="text" name="saldo" id=""><br />
+        <select name="tipo_cuenta" id="">
+            <option value="corriente">Cuenta Corriente</option>
+            <option value="ahorro">Cuenta Ahorro</option>
+        </select>
+        <br>
+        <input type="submit" value="Enviar">
+    </form>
+
+</div>
+
+</body>
+</html>
