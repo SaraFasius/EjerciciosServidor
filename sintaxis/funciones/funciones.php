@@ -1,9 +1,9 @@
 <?php
+
 function sumar(int $a, int $b):int{
     $resultado = $a + $b;
     return $resultado;
 }
-
 /***
  * Según la hora mostrará un mensaje de Buenos días 6-14, Buenas tardes, 15-20 y Buenas noches 21-5
  * @param int $hora Es la hora para generar el saludo
@@ -18,7 +18,6 @@ function saludar(int $hora):string{
     };
     return $saludo;
 }
-
 /***
  * Según la hora mostrará un mensaje de Buenos días 6-14, Buenas tardes, 15-20 y Buenas noches 21-5
  * @param int $hora Es la hora para generar el saludo
@@ -33,6 +32,4 @@ function saludar2(int $hora):string{
     };
     return $saludo;
 }
-?>
-
 

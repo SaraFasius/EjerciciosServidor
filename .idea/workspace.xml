@@ -5,8 +5,19 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3dfb7f99-7331-45de-a10c-b66a69534e58" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/sintaxis/funciones/sumar.php" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sintaxis/prueba.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sintaxis/funciones/AreaCirculo/index.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sintaxis/funciones/cajaSorpresa/index.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sintaxis/funciones/inmobiliariaHorizonte/alquileres.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sintaxis/funciones/inmobiliariaHorizonte/funciones/plantilla.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sintaxis/estructurasSelectivas/matchCalculadora/datos.php" beforeDir="false" afterPath="$PROJECT_DIR$/sintaxis/estructurasSelectivas/matchCalculadora/datos.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sintaxis/estructurasSelectivas/matchConversionMedidas/datos.php" beforeDir="false" afterPath="$PROJECT_DIR$/sintaxis/estructurasSelectivas/matchConversionMedidas/datos.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sintaxis/funciones/funciones.php" beforeDir="false" afterPath="$PROJECT_DIR$/sintaxis/funciones/funciones.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../uf1841/a6-inmobiliaria/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/../uf1841/a6-inmobiliaria/css/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../uf1841/a6-inmobiliaria/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/../uf1841/a6-inmobiliaria/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../uf1841/prueba.html" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,66 +39,66 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
     <option name="ROOT_SYNC" value="DONT_SYNC" />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="3.084561120539708E-13" />
-      <entry key="MS500" value="0.003146579261909181" />
-      <entry key="S2" value="0.2368425341934933" />
-      <entry key="S5" value="0.5633717068742805" />
-      <entry key="S10" value="0.8109786756438835" />
-      <entry key="S30" value="1.7419617956311073" />
-      <entry key="S60" value="3.0694270381375857" />
-      <entry key="M2" value="7.961009888837006" />
-      <entry key="M5" value="29.861772937950846" />
-      <entry key="M10" value="69.67397773023684" />
-      <entry key="M15" value="104.94623837596434" />
-      <entry key="M30" value="185.30208970912636" />
-      <entry key="H1" value="310.4287395275809" />
-      <entry key="H2" value="555.3001483487153" />
-      <entry key="H4" value="1045.9893637426464" />
-      <entry key="D1" value="3142.6705748599843" />
-      <entry key="W1" value="4174.21750414543" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000000033" />
+      <entry key="S2" value="1.0002404673953247" />
+      <entry key="S5" value="1.0365353112328424" />
+      <entry key="S10" value="1.218303253609676" />
+      <entry key="S30" value="2.0762056403454894" />
+      <entry key="S60" value="4.331686400505136" />
+      <entry key="M2" value="11.196044512051577" />
+      <entry key="M5" value="26.722227298929027" />
+      <entry key="M10" value="39.57948835193554" />
+      <entry key="M15" value="50.185255521085196" />
+      <entry key="M30" value="85.5965914197525" />
+      <entry key="H1" value="161.71958498650238" />
+      <entry key="H2" value="342.78062838170456" />
+      <entry key="H4" value="775.3436647428978" />
+      <entry key="D1" value="3219.4981507993575" />
+      <entry key="W1" value="4662.429991314021" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.000003043156585" />
-      <entry key="S2" value="1.0417669393754103" />
-      <entry key="S5" value="1.2840247673848846" />
-      <entry key="S10" value="1.6269312007724355" />
-      <entry key="S30" value="2.766897209065988" />
-      <entry key="S60" value="3.7278525874170385" />
-      <entry key="M2" value="4.9253173337815515" />
-      <entry key="M5" value="6.842449848373302" />
-      <entry key="M10" value="9.15246000922968" />
-      <entry key="M15" value="11.492459207353276" />
-      <entry key="M30" value="18.221173554301224" />
-      <entry key="H1" value="32.45552717251326" />
-      <entry key="H2" value="66.14585334323071" />
-      <entry key="H4" value="134.9576186791594" />
-      <entry key="D1" value="435.9112253719697" />
-      <entry key="W1" value="589.4030607199086" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="4.2122579110421583E-103" />
+      <entry key="S5" value="1.1215173120095366E-41" />
+      <entry key="S10" value="3.3489062572869035E-21" />
+      <entry key="S30" value="1.4961242546960844E-7" />
+      <entry key="S60" value="3.8679765442628956E-4" />
+      <entry key="M2" value="0.01966720182940292" />
+      <entry key="M5" value="0.21239962003910848" />
+      <entry key="M10" value="0.7604764967984834" />
+      <entry key="M15" value="1.9458345401590018" />
+      <entry key="M30" value="7.988265813162844" />
+      <entry key="H1" value="22.794763296953434" />
+      <entry key="H2" value="54.471366541326134" />
+      <entry key="H4" value="120.68342314342514" />
+      <entry key="D1" value="475.52998124005967" />
+      <entry key="W1" value="688.5702181450611" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0015218058196759326" />
-      <entry key="MS500" value="0.27512116692398203" />
-      <entry key="S2" value="0.9590064933610846" />
-      <entry key="S5" value="1.6514603896177606" />
-      <entry key="S10" value="2.2972212899195803" />
-      <entry key="S30" value="4.4020874606670155" />
-      <entry key="S60" value="6.70465418729237" />
-      <entry key="M2" value="12.795956408361578" />
-      <entry key="M5" value="36.62374987470112" />
-      <entry key="M10" value="78.75738731714664" />
-      <entry key="M15" value="116.3761383019387" />
-      <entry key="M30" value="203.47098974733495" />
-      <entry key="H1" value="342.8380321101326" />
-      <entry key="H2" value="621.4018484008674" />
-      <entry key="H4" value="1180.905314464132" />
-      <entry key="D1" value="3578.561501572653" />
-      <entry key="W1" value="4763.616709197414" />
+      <entry key="MS100" value="0.7900413118633771" />
+      <entry key="MS500" value="0.9539595505475613" />
+      <entry key="S2" value="0.9885228907087734" />
+      <entry key="S5" value="1.0316390795694566" />
+      <entry key="S10" value="1.2153996658286486" />
+      <entry key="S30" value="2.0711041508993873" />
+      <entry key="S60" value="4.315490533192847" />
+      <entry key="M2" value="11.182588494630204" />
+      <entry key="M5" value="26.896217692351026" />
+      <entry key="M10" value="40.30917136006009" />
+      <entry key="M15" value="52.10367654540175" />
+      <entry key="M30" value="93.55946786324485" />
+      <entry key="H1" value="184.48914101877372" />
+      <entry key="H2" value="397.2247851351336" />
+      <entry key="H4" value="895.996282524018" />
+      <entry key="D1" value="3695.007285453334" />
+      <entry key="W1" value="5350.995896515689" />
     </decayedShown>
   </component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/usr/bin/php" />
@@ -103,16 +114,18 @@
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
     &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;JavaScript Debug.utilidades.php.executor&quot;: &quot;Debug&quot;,
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
     &quot;PHP Script.bonoloto.php.executor&quot;: &quot;Debug&quot;,
     &quot;PHP Script.datos.php.executor&quot;: &quot;Debug&quot;,
     &quot;PHP Script.e18SaludoFuncionHora.php.executor&quot;: &quot;Debug&quot;,
     &quot;PHP Script.ejercicio1MenorEdad.php.executor&quot;: &quot;Debug&quot;,
+    &quot;PHP Script.funciones.php.executor&quot;: &quot;Run&quot;,
     &quot;PHP Script.index.php.executor&quot;: &quot;Debug&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;last_opened_file_path&quot;: &quot;/var/www/html/servidor&quot;,
     &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
@@ -127,11 +140,11 @@
 }</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/sintaxis/funciones/e4AreaCirculo" />
       <recent name="$PROJECT_DIR$/sintaxis/estructurasRepetitivas" />
       <recent name="$PROJECT_DIR$/sintaxis/estructurasRepetitivas/tirarDado" />
       <recent name="$PROJECT_DIR$/sintaxis/estructurasRepetitivas/tirarDado/img" />
       <recent name="$PROJECT_DIR$/sintaxis/estructurasSelectivas" />
-      <recent name="$PROJECT_DIR$" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -169,6 +182,10 @@
       <workItem from="1796300586748" duration="1119000" />
       <workItem from="1796301734634" duration="2728000" />
       <workItem from="1796304517570" duration="170000" />
+      <workItem from="1796801743637" duration="6761000" />
+      <workItem from="1796991383110" duration="3000" />
+      <workItem from="1797233844191" duration="13568000" />
+      <workItem from="1797320032330" duration="339000" />
     </task>
     <servers />
   </component>

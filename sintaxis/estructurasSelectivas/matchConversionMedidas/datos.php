@@ -15,9 +15,9 @@ if (is_numeric($medida)) {
         "mm" => ($medida * 1000)." milimetros",
         default => null,
     };
-    $mensaje = "La medida <b>$medida</b> es  $conversion <br><a href='index.html'>Volver al inicio</a>";
+    $mensaje = "La medida <b>$medida</b> es  $conversion <br><a href='index.php'>Volver al inicio</a>";
 } else {
-    $mensaje = "Error la medida <b>$medida</b> no es correcta. <a href='index.html'>Vuelve a introducir el valor</a>";
+    $mensaje = "Error la medida <b>$medida</b> no es correcta. <a href='index.php'>Vuelve a introducir el valor</a>";
 }
 
 ?>
