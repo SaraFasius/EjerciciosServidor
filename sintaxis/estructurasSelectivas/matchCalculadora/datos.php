@@ -17,12 +17,12 @@ if(is_numeric($num1) && is_numeric($num2)){
         "*"=>$num1*$num2,
         "/"=>$num2!=0? $num1/$num2 : "No se puede dividir entre 0",
     };
-    $mensaje="El numero  $num1 $operador $num2 = $resultado <br> <a href='index.html'>Volver a Inicio</a>" ;
+    $mensaje="El numero  $num1 $operador $num2 = $resultado <br> <a href='index.php'>Volver a Inicio</a>" ;
 
 }elseif(!is_numeric($num1)){
-    $mensaje="Error el valor <b>$num1</b> no es correcto. <a href='index.html'>Vuelve a introducir un dato que sea correcto</a>";
+    $mensaje="Error el valor <b>$num1</b> no es correcto. <a href='index.php'>Vuelve a introducir un dato que sea correcto</a>";
     }else{
-    $mensaje="Error el valor <b>$num2</b> no es correcto. <a href='index.html'>Vuelve a introducir un dato que sea correcto</a>";
+    $mensaje="Error el valor <b>$num2</b> no es correcto. <a href='index.php'>Vuelve a introducir un dato que sea correcto</a>";
 }
 ?>
 

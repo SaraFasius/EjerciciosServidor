@@ -43,3 +43,26 @@ th {
 tr:nth-child(even) {
     background: #f2f2f2;
 }
+
+/* ESTILOS ESPECÃFICOS DEL EJERCICIO */
+
+.mensaje {
+    padding: 8px;
+    opacity: 0;
+    animation: aparecer 0.5s forwards;
+}
+
+.regalo {
+    color: green;
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
