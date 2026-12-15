@@ -4,9 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3dfb7f99-7331-45de-a10c-b66a69534e58" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/sintaxis/funciones/sumar.php" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sintaxis/prueba.php" afterDir="false" />
+    <list default="true" id="3dfb7f99-7331-45de-a10c-b66a69534e58" name="Changes" comment="Modificaciones de los ejercicios 14/12/26">
+      <change afterPath="$PROJECT_DIR$/arrays/index.php" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,66 +27,66 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
     <option name="ROOT_SYNC" value="DONT_SYNC" />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="3.084561120539708E-13" />
-      <entry key="MS500" value="0.003146579261909181" />
-      <entry key="S2" value="0.2368425341934933" />
-      <entry key="S5" value="0.5633717068742805" />
-      <entry key="S10" value="0.8109786756438835" />
-      <entry key="S30" value="1.7419617956311073" />
-      <entry key="S60" value="3.0694270381375857" />
-      <entry key="M2" value="7.961009888837006" />
-      <entry key="M5" value="29.861772937950846" />
-      <entry key="M10" value="69.67397773023684" />
-      <entry key="M15" value="104.94623837596434" />
-      <entry key="M30" value="185.30208970912636" />
-      <entry key="H1" value="310.4287395275809" />
-      <entry key="H2" value="555.3001483487153" />
-      <entry key="H4" value="1045.9893637426464" />
-      <entry key="D1" value="3142.6705748599843" />
-      <entry key="W1" value="4174.21750414543" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000266368736" />
+      <entry key="S2" value="1.0127752913190564" />
+      <entry key="S5" value="1.1748027759406876" />
+      <entry key="S10" value="1.418104377292063" />
+      <entry key="S30" value="1.7882083103153288" />
+      <entry key="S60" value="2.3324910058625354" />
+      <entry key="M2" value="5.037705825096624" />
+      <entry key="M5" value="22.469255474868167" />
+      <entry key="M10" value="59.71105092760738" />
+      <entry key="M15" value="94.56630679495261" />
+      <entry key="M30" value="176.03392128229206" />
+      <entry key="H1" value="302.8439300189531" />
+      <entry key="H2" value="548.6611871110184" />
+      <entry key="H4" value="1039.8216378131606" />
+      <entry key="D1" value="3140.5674251570863" />
+      <entry key="W1" value="4175.438506710463" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.000003043156585" />
-      <entry key="S2" value="1.0417669393754103" />
-      <entry key="S5" value="1.2840247673848846" />
-      <entry key="S10" value="1.6269312007724355" />
-      <entry key="S30" value="2.766897209065988" />
-      <entry key="S60" value="3.7278525874170385" />
-      <entry key="M2" value="4.9253173337815515" />
-      <entry key="M5" value="6.842449848373302" />
-      <entry key="M10" value="9.15246000922968" />
-      <entry key="M15" value="11.492459207353276" />
-      <entry key="M30" value="18.221173554301224" />
-      <entry key="H1" value="32.45552717251326" />
-      <entry key="H2" value="66.14585334323071" />
-      <entry key="H4" value="134.9576186791594" />
-      <entry key="D1" value="435.9112253719697" />
-      <entry key="W1" value="589.4030607199086" />
+      <entry key="MS100" value="1.813681872610558E-15" />
+      <entry key="MS500" value="0.0011264507861914277" />
+      <entry key="S2" value="0.1832010909850945" />
+      <entry key="S5" value="0.5071906308933373" />
+      <entry key="S10" value="0.7121935537983006" />
+      <entry key="S30" value="0.9572801133666242" />
+      <entry key="S60" value="1.5131025639912241" />
+      <entry key="M2" value="2.8948430058081938" />
+      <entry key="M5" value="5.685586605396291" />
+      <entry key="M10" value="8.577249278860442" />
+      <entry key="M15" value="11.134048447564002" />
+      <entry key="M30" value="18.111740340180358" />
+      <entry key="H1" value="32.45273961153401" />
+      <entry key="H2" value="66.1164764813466" />
+      <entry key="H4" value="134.9036293125417" />
+      <entry key="D1" value="436.3420634318396" />
+      <entry key="W1" value="590.2930620433565" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0015218058196759326" />
-      <entry key="MS500" value="0.27512116692398203" />
-      <entry key="S2" value="0.9590064933610846" />
-      <entry key="S5" value="1.6514603896177606" />
-      <entry key="S10" value="2.2972212899195803" />
-      <entry key="S30" value="4.4020874606670155" />
-      <entry key="S60" value="6.70465418729237" />
-      <entry key="M2" value="12.795956408361578" />
-      <entry key="M5" value="36.62374987470112" />
-      <entry key="M10" value="78.75738731714664" />
-      <entry key="M15" value="116.3761383019387" />
-      <entry key="M30" value="203.47098974733495" />
-      <entry key="H1" value="342.8380321101326" />
-      <entry key="H2" value="621.4018484008674" />
-      <entry key="H4" value="1180.905314464132" />
-      <entry key="D1" value="3578.561501572653" />
-      <entry key="W1" value="4763.616709197414" />
+      <entry key="MS100" value="0.007866840234818113" />
+      <entry key="MS500" value="0.37962066023757063" />
+      <entry key="S2" value="0.9096081580151979" />
+      <entry key="S5" value="1.492676289442565" />
+      <entry key="S10" value="2.0076127028252837" />
+      <entry key="S30" value="2.692712567779527" />
+      <entry key="S60" value="3.8048689721543876" />
+      <entry key="M2" value="7.883574405209322" />
+      <entry key="M5" value="28.09402763941509" />
+      <entry key="M10" value="68.22828694077646" />
+      <entry key="M15" value="105.64329668358614" />
+      <entry key="M30" value="194.09562697289454" />
+      <entry key="H1" value="335.2513925020649" />
+      <entry key="H2" value="614.73396213433" />
+      <entry key="H4" value="1174.6838069957778" />
+      <entry key="D1" value="3576.8891968411876" />
+      <entry key="W1" value="4765.727711006727" />
     </decayedShown>
   </component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/usr/bin/php" />
@@ -96,35 +95,38 @@
   &quot;fromUser&quot;: false
 }</component>
   <component name="ProjectId" id="3M0IWDoFORhAH93kikxg4s140GB" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;PHP Script.bonoloto.php.executor&quot;: &quot;Debug&quot;,
-    &quot;PHP Script.datos.php.executor&quot;: &quot;Debug&quot;,
-    &quot;PHP Script.e18SaludoFuncionHora.php.executor&quot;: &quot;Debug&quot;,
-    &quot;PHP Script.ejercicio1MenorEdad.php.executor&quot;: &quot;Debug&quot;,
-    &quot;PHP Script.index.php.executor&quot;: &quot;Debug&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/var/www/html/servidor&quot;,
-    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "PHP Script.bonoloto.php.executor": "Debug",
+    "PHP Script.datos.php.executor": "Debug",
+    "PHP Script.e18SaludoFuncionHora.php.executor": "Debug",
+    "PHP Script.ejercicio1MenorEdad.php.executor": "Debug",
+    "PHP Script.index.php.executor": "Debug",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "/var/www/html/servidor",
+    "list.type.of.created.stylesheet": "CSS",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/sintaxis/estructurasRepetitivas" />
@@ -170,6 +172,15 @@
       <workItem from="1796301734634" duration="2728000" />
       <workItem from="1796304517570" duration="170000" />
     </task>
+    <task id="LOCAL-00001" summary="Modificaciones de los ejercicios 14/12/26">
+      <option name="closed" value="true" />
+      <created>1797327087656</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1797327087656</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -185,6 +196,10 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Modificaciones de los ejercicios 14/12/26" />
+    <option name="LAST_COMMIT_MESSAGE" value="Modificaciones de los ejercicios 14/12/26" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
