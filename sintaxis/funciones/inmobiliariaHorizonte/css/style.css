@@ -1,0 +1,338 @@
+/* Comunes */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ccc;
+    padding-bottom: 4rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+.img-fluid {
+    max-width: 100%;
+}
+
+main {
+    margin: 1rem 2.5rem;
+
+}
+
+/* Header */
+
+.main-header {
+    background: #0c2840 url("/img/patron-cabecera.jpg");
+    padding: .5rem;
+    position: relative; /* PAra marcarlo como elemento de referencia */
+}
+
+.logo-img {
+    width: 2rem;
+    display: inline-block;
+    border-radius: .25rem;
+}
+
+.logo h1 {
+    display: inline-block;
+    color: #fff;
+}
+
+/* navegaciÃ³n principal */
+.main-nav {
+    position: absolute;
+    right: .5rem;
+    top: 1.5rem;
+}
+
+.main-nav ul li {
+    display: inline-block;
+    margin: 0 .5rem;
+}
+
+.main-nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.main-nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Navegacion stiky */
+
+.nav-sticky {
+    background: #E8EEF5;
+    padding: 1rem;
+    position: sticky; /* Ponemos que sea sticky */
+    top: 0; /* Siempre definir un valor en top */
+    z-index: 1000;
+    box-shadow: 0 .125rem .5rem #00000077;
+}
+
+.nav-sticky ul {
+    margin: 0;
+    padding-left: 0;
+    margin-left: 1.5rem;
+}
+
+.nav-sticky ul li {
+    display: inline-block;
+}
+
+.nav-sticky ul li a {
+    margin: 0 .5rem;
+    color: #0c2840;
+    padding: .5rem;
+}
+
+.nav-sticky ul li a.active,
+.nav-sticky ul li a:hover {
+    background: #0c2840;
+    color: #fff;
+    border-radius: .25rem;
+}
+
+/* Formulario*/
+form {
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: .5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 .125rem .5rem #00000077;
+}
+
+.form-label {
+    display:none ;
+}
+
+.form-group {
+    display: inline-block;
+    margin-right: .5rem;
+}
+
+.form-control {
+    padding: .5rem 1rem;
+    max-width: 9rem;
+    border-radius: .25rem;
+    border: 1px solid #666;
+}
+
+.btn {
+    padding: .5rem 1rem;
+    border: 1px solid #666;
+    border-radius: .25rem;
+}
+
+.btn-submit {
+    background: #0c2840;
+    color: #fff;
+}
+
+.btn-reset {
+    background: #666;
+    color: #fff;
+}
+
+/* Tabla */
+.img-container {
+    max-width: 100px;
+    position: relative;
+    padding: 1rem;
+}
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th {
+    background: #0c2840;
+    color: #fff;
+    padding: .5rem;
+}
+
+.table th:first-child {
+    border-top-left-radius: .25rem;
+}
+
+.table th:last-child {
+    border-top-right-radius: .25rem;
+}
+
+.table td {
+    text-align: center;
+}
+
+.table tr:nth-child(even) {
+    background: #aec5d9;
+}
+
+.table tr:nth-child(odd) {
+    background: #fff;
+}
+
+.price {
+    position: absolute;
+    right: 2rem;
+    bottom: 2rem;
+    background: #00000077;
+    color: #fff;
+    font-weight: bold;
+    padding: .25rem;
+    border-radius: .25rem;
+}
+
+
+
+
+/* Footer */
+.main-footer {
+    background: #0c2840;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    color: #fff;
+    padding: .5rem;
+}
+.menu-footer {
+    position: absolute;
+    right: 1rem;
+    top: .5rem;
+}
+
+.menu-footer li {
+    display: inline-block;
+}
+
+.menu-footer li a {
+    color: #a0c4ff;
+    margin: 0 1rem;
+}
+
+.menu-footer li a:hover {
+    text-decoration: underline;
+}
+
+/* ============================================================
+   AMPLIACIÃ“N: COMPONENTES REUTILIZABLES
+   ============================================================ */
+
+/* Formulario de detalle */
+
+.form-detalle {
+    max-width: 650px;
+}
+
+.form-detalle .form-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 1rem;
+    margin: 0;
+    padding: .75rem 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.form-detalle .form-label {
+    display: block;
+    font-weight: bold;
+    color: #0c2840;
+}
+
+.form-detalle .form-control {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+}
+
+/* Botones de acciones */
+
+.form-detalle .form-group:last-child,
+.acciones {
+    display: flex;
+    justify-content: flex-end;
+    gap: .5rem;
+    border: none;
+}
+
+/* Ficha de informaciÃ³n */
+
+.ficha {
+    max-width: 650px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background: #fff;
+    border-radius: .5rem;
+    box-shadow: 0 .125rem .5rem #00000077;
+}
+
+.ficha h2 {
+    margin-top: 0;
+    color: #0c2840;
+}
+
+.ficha .table td {
+    padding: .75rem;
+    text-align: left;
+}
+
+.ficha .table .total td {
+    background: #0c2840;
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* AlineaciÃ³n de importes econÃ³micos */
+
+.importe {
+    text-align: right !important;
+}
+
+/* BotÃ³n de impresiÃ³n */
+
+.btn-imprimir {
+    background: #fff;
+    color: #0c2840;
+    cursor: pointer;
+}
+
+/* ImpresiÃ³n y generaciÃ³n de PDF */
+
+@media print {
+
+    @page {
+        size: A4;
+        margin: 20mm;
+    }
+
+    .main-nav,
+    .nav-sticky,
+    .main-footer,
+    .acciones {
+        display: none;
+    }
+
+    body,
+    .main-header {
+        background: #fff;
+    }
+
+    .logo h1 {
+        color: #0c2840;
+    }
+
+    body,
+    main,
+    .ficha {
+        margin: 0;
+        padding: 0;
+    }
+
+    .ficha {
+        max-width: none;
+        box-shadow: none;
+        print-color-adjust: exact;
+    }
+}
