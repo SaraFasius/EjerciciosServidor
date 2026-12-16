@@ -4,10 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3dfb7f99-7331-45de-a10c-b66a69534e58" name="Changes" comment="Explicación de Arrays">
-      <change beforePath="$PROJECT_DIR$/sintaxis/estructurasRepetitivas/bonoloto/bonoloto.php" beforeDir="false" afterPath="$PROJECT_DIR$/sintaxis/estructurasRepetitivas/bonoloto/index.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sintaxis/estructurasRepetitivas/tablaMultiplicar/tablaMultiplicar.php" beforeDir="false" afterPath="$PROJECT_DIR$/sintaxis/estructurasRepetitivas/tablaMultiplicar/index.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sintaxis/factura/factura.php" beforeDir="false" afterPath="$PROJECT_DIR$/sintaxis/factura/index.php" afterDir="false" />
+    <list default="true" id="3dfb7f99-7331-45de-a10c-b66a69534e58" name="Changes" comment="CAmbio los ficheros principales a index.php">
+      <change afterPath="$PROJECT_DIR$/proyecto/index.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/index.php" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,71 +25,72 @@
       <list>
         <option value="HTML File" />
         <option value="CSS File" />
+        <option value="README" />
         <option value="PHP File" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/proyecto" />
     <option name="ROOT_SYNC" value="DONT_SYNC" />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000465810550534" />
-      <entry key="S5" value="1.0378096813954405" />
-      <entry key="S10" value="1.3744012734072206" />
-      <entry key="S30" value="2.798451666390751" />
-      <entry key="S60" value="3.8619403379789126" />
-      <entry key="M2" value="6.908854574554565" />
-      <entry key="M5" value="24.154175582175366" />
-      <entry key="M10" value="55.304184248875345" />
-      <entry key="M15" value="86.15304018068706" />
-      <entry key="M30" value="173.7613556957707" />
-      <entry key="H1" value="320.3686090151833" />
-      <entry key="H2" value="581.5703946373924" />
-      <entry key="H4" value="1081.8672852233326" />
-      <entry key="D1" value="3251.3134010460644" />
-      <entry key="W1" value="4342.255039730889" />
+      <entry key="MS100" value="1.000000000649478" />
+      <entry key="MS500" value="1.0145382759016095" />
+      <entry key="S2" value="1.3472387840051097" />
+      <entry key="S5" value="1.655140735014077" />
+      <entry key="S10" value="1.8275850843007646" />
+      <entry key="S30" value="2.535869362234698" />
+      <entry key="S60" value="3.9082144514235666" />
+      <entry key="M2" value="6.52837006044274" />
+      <entry key="M5" value="13.52790643590154" />
+      <entry key="M10" value="23.19530015399781" />
+      <entry key="M15" value="31.65843778468466" />
+      <entry key="M30" value="66.12624482861314" />
+      <entry key="H1" value="172.03521678885107" />
+      <entry key="H2" value="419.9205531010652" />
+      <entry key="H4" value="921.9636163954101" />
+      <entry key="D1" value="3270.0541206766534" />
+      <entry key="W1" value="4528.054698909715" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.4467490312565212E-239" />
-      <entry key="S2" value="1.9502873716525922E-60" />
-      <entry key="S5" value="1.3108252704256225E-24" />
-      <entry key="S10" value="1.2102825014083645E-12" />
-      <entry key="S30" value="1.4781594172134238E-4" />
-      <entry key="S60" value="0.02018073658546614" />
-      <entry key="M2" value="0.33970132847630263" />
-      <entry key="M5" value="2.838677773380066" />
-      <entry key="M10" value="7.834141865728232" />
-      <entry key="M15" value="12.438672874041744" />
-      <entry key="M30" value="23.548477500017697" />
-      <entry key="H1" value="41.06220426029178" />
-      <entry key="H2" value="75.62584228484324" />
-      <entry key="H4" value="144.71581419994473" />
-      <entry key="D1" value="454.68862580577985" />
-      <entry key="W1" value="616.425452832844" />
+      <entry key="MS500" value="4.848466580801587E-90" />
+      <entry key="S2" value="4.692465644133143E-23" />
+      <entry key="S5" value="1.1710095760474941E-9" />
+      <entry key="S10" value="3.422401404792959E-5" />
+      <entry key="S30" value="0.034052934348162735" />
+      <entry key="S60" value="0.22028500931834744" />
+      <entry key="M2" value="0.6403455175124728" />
+      <entry key="M5" value="1.4274175436459517" />
+      <entry key="M10" value="2.056348698221619" />
+      <entry key="M15" value="2.685110488165455" />
+      <entry key="M30" value="6.985217457482925" />
+      <entry key="H1" value="21.81043014204006" />
+      <entry key="H2" value="56.14367608826493" />
+      <entry key="H4" value="125.8690643703938" />
+      <entry key="D1" value="460.32688000856285" />
+      <entry key="W1" value="645.6659415151959" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9460576467255959" />
-      <entry key="MS500" value="0.9889709163809315" />
-      <entry key="S2" value="0.9972777281169966" />
-      <entry key="S5" value="1.036666958821546" />
-      <entry key="S10" value="1.3736771388254887" />
-      <entry key="S30" value="2.798062946407329" />
-      <entry key="S60" value="3.877526331849839" />
-      <entry key="M2" value="7.21794648499576" />
-      <entry key="M5" value="26.910847485229855" />
-      <entry key="M10" value="63.044625190076886" />
-      <entry key="M15" value="98.50162952137046" />
-      <entry key="M30" value="197.23347317853987" />
-      <entry key="H1" value="361.36845753138317" />
-      <entry key="H2" value="657.1429830043497" />
-      <entry key="H4" value="1226.536408000919" />
-      <entry key="D1" value="3705.980380973496" />
-      <entry key="W1" value="4958.67638925943" />
+      <entry key="MS100" value="0.8766057219013775" />
+      <entry key="MS500" value="0.9882433510531963" />
+      <entry key="S2" value="1.338875045868425" />
+      <entry key="S5" value="1.6511486888689342" />
+      <entry key="S10" value="1.8253830067692869" />
+      <entry key="S30" value="2.565848705611345" />
+      <entry key="S60" value="4.11503831775852" />
+      <entry key="M2" value="7.145505978818995" />
+      <entry key="M5" value="14.930202703315537" />
+      <entry key="M10" value="25.231506798173346" />
+      <entry key="M15" value="34.325835903491495" />
+      <entry key="M30" value="73.09061784317672" />
+      <entry key="H1" value="193.81478411639227" />
+      <entry key="H2" value="476.02580964615777" />
+      <entry key="H4" value="1047.7920979325538" />
+      <entry key="D1" value="3730.3588977424006" />
+      <entry key="W1" value="5173.7163096917" />
     </decayedShown>
   </component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/usr/bin/php" />
@@ -116,7 +118,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "ejercicio1",
     "last_opened_file_path": "/var/www/html/servidor",
     "list.type.of.created.stylesheet": "CSS",
     "node.js.detected.package.eslint": "true",
@@ -126,16 +128,16 @@
     "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
+    "settings.editor.selected.configurable": "inlay.hints"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/arrays/ejercicioInventado" />
+      <recent name="$PROJECT_DIR$/arrays/index" />
       <recent name="$PROJECT_DIR$/sintaxis/estructurasRepetitivas" />
       <recent name="$PROJECT_DIR$/sintaxis/estructurasRepetitivas/tirarDado" />
       <recent name="$PROJECT_DIR$/sintaxis/estructurasRepetitivas/tirarDado/img" />
-      <recent name="$PROJECT_DIR$/sintaxis/estructurasSelectivas" />
-      <recent name="$PROJECT_DIR$" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -173,6 +175,7 @@
       <workItem from="1796300586748" duration="1119000" />
       <workItem from="1796301734634" duration="2728000" />
       <workItem from="1796304517570" duration="170000" />
+      <workItem from="1797406503984" duration="6826000" />
     </task>
     <task id="LOCAL-00001" summary="Modificaciones de los ejercicios 14/12/26">
       <option name="closed" value="true" />
@@ -198,7 +201,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797329561110</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="CAmbio los ficheros principales a index.php">
+      <option name="closed" value="true" />
+      <created>1797329881766</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1797329881766</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -219,7 +230,8 @@
     <MESSAGE value="Modificaciones de los ejercicios 14/12/26" />
     <MESSAGE value="Explicacion de Arrays" />
     <MESSAGE value="Explicación de Arrays" />
-    <option name="LAST_COMMIT_MESSAGE" value="Explicación de Arrays" />
+    <MESSAGE value="CAmbio los ficheros principales a index.php" />
+    <option name="LAST_COMMIT_MESSAGE" value="CAmbio los ficheros principales a index.php" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
